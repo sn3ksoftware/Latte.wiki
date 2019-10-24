@@ -1,6 +1,6 @@
 # Welcome to Latte!
 
-![Latte’s Logo](https://raw.githubusercontent.com/sn3ksoftware/Latte/master/latte.png)
+<img src="latte.png" width="150px" height="150px" alt="Latte's logo" />
 
 _Latte_ is a package distribution system for 
 [StaSh](https://github.com/ywangd/stash), 
